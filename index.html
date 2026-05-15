@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca Pessoal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>📚 Biblioteca Pessoal</h1>
+
+        <nav>
+            <ul>
+                <li>Total de livros: <span id="total">0</span></li>
+                <li>Favoritos: <span id="favoritos">0</span></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <aside>
+            <section class="form-section">
+                <h2>Adicionar Livro</h2>
+
+                <form id="formLivro">
+
+                    <label for="titulo">Título</label>
+                    <input type="text" id="titulo" required>
+
+                    <label for="autor">Autor</label>
+                    <input type="text" id="autor" required>
+
+                    <label for="categoria">Categoria</label>
+                    <select id="categoria">
+                        <option>Romance</option>
+                        <option>Terror</option>
+                        <option>Ficção</option>
+                        <option>Aventura</option>
+                        <option>Outros</option>
+                    </select>
+
+                    <label>
+                        <input type="checkbox" id="favorito">
+                        Favorito ⭐
+                    </label>
+
+                    <button type="submit">Cadastrar</button>
+                </form>
+            </section>
+        </aside>
+
+        <section class="biblioteca">
+
+            <div class="topo-lista">
+                <input type="text" id="pesquisa" placeholder="Pesquisar livro...">
+
+                <button id="modoEscuro">🌙</button>
+            </div>
+
+            <section id="listaLivros"></section>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Projeto Biblioteca Pessoal - JavaScript DOM</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
